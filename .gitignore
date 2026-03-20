@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+
+.vscode/
+
+insurance-frontend/node_modules/
+insurance-frontend/dist/
+
+insurance-backend/target/
+insurance-backend/*.log
+
+.m2/
+maven/
